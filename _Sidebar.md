@@ -24,3 +24,4 @@
 - [components / WindowManager](components-WindowManager)
 - [future / PORTING_PLAN](future-PORTING_PLAN)
 - [future / REFACTORING_PLAN](future-REFACTORING_PLAN)
+- [future / RESEDIT_5](future-RESEDIT_5)
